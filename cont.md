@@ -1,4 +1,4 @@
-The [ontinuation][cont] transformer, `aka::trans::cont`, layers continuation control over a monad. The base type, `aka::cont`, provides continuation control on its own.
+The continuation transformer, `aka::trans::cont`, layers continuation control over a monad. The base type, `aka::cont`, provides continuation control on its own.
 
 ## Structures
 The continuation transformer is a monad, functor, and applicative functor.
