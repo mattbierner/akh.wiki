@@ -1,6 +1,6 @@
 Akh monad transformers are functions that take a monad and return a new monad.
 
-## Transformer Interface
+## General Transformer Interface
 
 #### `M.inner`
 The type of the inner monad passed to the transformer.
