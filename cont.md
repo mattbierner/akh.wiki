@@ -22,8 +22,8 @@ runCont(c, console.log); // logs: -4
 }
 ```
 
-#### `DontT::runContT(m, k)`
-Same as `DContT::runDCont` but for transformed types
+#### `ontT::runContT(m, k)`
+Same as `ContT::runCont` but for transformed types
 
 
 ## Continuation Control Interface
