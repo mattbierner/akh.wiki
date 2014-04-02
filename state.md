@@ -1,7 +1,7 @@
 The state transformer, `aka::trans::state`, layers state over a monad. The base type, `aka::state`, provides stateful computations its own.
 
 ## Structures
-The continuation transformer is a monad, monoid, functor, and applicative functor.
+The state transformer is a monad, monoid, functor, and applicative functor.
 
 ## Running
 
