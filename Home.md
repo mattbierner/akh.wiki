@@ -5,3 +5,12 @@
 * [DCont and DContT](dcont) delimited continuations
 * [Cont and ContT](cont) regular continuations
 * [State and StateT](state) stateful computations
+
+
+### 3rd Party Library Akh Transformers and Types
+* [Stream-m](https://github.com/mattbierner/stream-m) - Lazy, potentially infinite [Nu][nu] stream monad transformer.
+* [Zipper-m](https://github.com/mattbierner/zipper-m) - [Neith][neith] zipper monad transformer.
+
+
+[nu]: https://github.com/mattbierner/nu
+[neith]: https://github.com/mattbierner/neith
