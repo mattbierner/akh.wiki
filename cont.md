@@ -22,7 +22,7 @@ runCont(c, console.log); // logs: -4
 }
 ```
 
-#### `ontT::runContT(m, k)`
+#### `ContT::runContT(m, k)`
 Same as `ContT::runCont` but for transformed types
 
 
