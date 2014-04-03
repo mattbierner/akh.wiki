@@ -1,4 +1,4 @@
-See [Fantasy Land's Applicative interface][fl]
+See [Fantasy Land's Applicative specification][fl]
 
 ## Applicative Interface
 
