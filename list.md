@@ -37,7 +37,7 @@ Flatmap list `a` with function `f`. `f` is mapped over `a`, returning a new `Lis
 List.runList(
     List.of(1)
         .chain(\x -> List.of([x, x + 1]))
-        .chain(\x -> List.of([x, x + 1]))); // [1, 2, 2, 4]
+        .chain(\x -> List.of([x, x * 2]))); // [1, 2, 2, 4]
 ```
 
 #### `a.map(f)`
