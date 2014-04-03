@@ -1,3 +1,5 @@
+* [Base Operations](base)
+
 ## Generic Interfaces
 * [Transformers](transformers)
 * [Applicative Functor](applicative)
