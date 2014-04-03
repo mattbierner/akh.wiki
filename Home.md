@@ -1,5 +1,6 @@
 ## Generic Interfaces
 * [Transformers](transformers)
+* [Applicative Functor](applicative)
 
 ## Types
 * [DCont and DContT](dcont) delimited continuations
