@@ -5,6 +5,7 @@
 * [DCont and DContT](dcont) delimited continuations
 * [Cont and ContT](cont) regular continuations
 * [State and StateT](state) stateful computations
+* [List and ListT](list)
 
 
 ## 3rd Party Library Akh Transformers and Types
