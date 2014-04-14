@@ -33,7 +33,7 @@ Lift can be used on both the type and instances.
 ```
 // These are the same
 M.lift(...);
-M.of(2).lift(...);
+M.of(2).lift(...); // note that this effectively discards the instance 
 ```
 
 #### `M.liftInner()`
