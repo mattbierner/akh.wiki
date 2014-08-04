@@ -10,8 +10,8 @@ var M = StateT (List);
 M.inner === List;
 
 var M = ErrorT (StateT (List));
-M.inner = StateT (List);
-M.inner.inner = List;
+M.inner === StateT (List);
+M.inner.inner === List;
 ```
 
 #### `M.lift()`
