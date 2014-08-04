@@ -16,5 +16,5 @@
 * [Zipper-m](https://github.com/mattbierner/zipper-m) - [Neith][neith] zipper monad transformer.
 
 
-[nu]: https://github.com/mattbierner/nu
+[nu]: http://mattbierner.github.io/nu/
 [neith]: https://github.com/mattbierner/neith
