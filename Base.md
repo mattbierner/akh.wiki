@@ -21,17 +21,17 @@ Concat Semigroups `a` and `b`, getting type from `a`.
 #### `liftM(f, m)`
 Lift unary function `f` to a monad, getting arguments from monadic value `m`.
 
-```
+```js
 List.runList(
-    liftM((*, 2), List.of(3)); // 6
+    liftM((x) => x * 2, List.of(3)); // 6
 ```
 
 #### `liftM2(f, m1, m2)`
 Lift binary function `f` to a monad, getting arguments from monadic values.
 
-```
+```js
 List.runList(
-    liftM2((*),
+    liftM2((x, y) => x * y,
         List.zero
             .concat(List.of(1))
             .concat(List.of(2)),
