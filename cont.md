@@ -8,18 +8,15 @@ The continuation transformer is a monad, functor, and applicative functor.
 #### `Cont::runCont(m, k)`
 Perform a continuation computation `m` and complete with outer continuation `k`.
 
-```
-with
-    import 'akh::cont' {runCont of callcc}
-in {
+```js
+const cont = requre('akh').cont
 
-var c = of(3)
-        .callcc(\k ->
-            k(4).map(+, 1))
-        .map(--);
+var c = cont.of(3)
+        .callcc(k =>
+            k(4).map(x => x + 1))
+        .map((x) => -x);
 
-runCont(c, console.log); // logs: -4
-}
+cont runCont(c, console.log); // logs: -4
 ```
 
 #### `ContT::runContT(m, k)`
