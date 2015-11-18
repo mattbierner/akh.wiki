@@ -8,23 +8,20 @@ The delimited continuation transformer is a monad, functor, and applicative func
 #### `DCont::runDCont(m, k)`
 Perform a delimited continuation computation `m` and complete with outer continuation `k`.
 
-```
-with
-    import 'akh::base' {liftM2},
-    import 'akh::dcont' {runDCont of shift reset}
-in {
+```js
+const liftM2 = require('akh').base.liftM2;
+const dcont = require('akh').dcont;
 
-var list = liftM2 @ \x y -> [x, y];
+var list = liftM2.bind(null, (x, y) -> [x, y]);
 
-var c = reset \ p ->
-    liftM2((+),
-        shift @ p \k ->
-            list(k (of 1), k (of 2)),
-        shift @ p \k ->
-            list(k (of 10), k (of 20)));
+const c = dcont.reset((p) =>
+    liftM2((x, y) => x + y,
+        dcont.shift(p, k =>
+            list(k(of(1)), k(of(2))),
+        dcont.shift(p, k =>
+            list(k(of(10)), k(of(20))));
 
-runDCont(c, console.log); // logs: [[11, 21], [12, 22]]
-}
+dcont.runDCont(c, console.log); // logs: [[11, 21], [12, 22]]
 ```
 
 #### `DContT::runDContT(m, k)`
