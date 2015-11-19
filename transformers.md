@@ -9,7 +9,7 @@ The type of the inner monad passed to the transformer.
 const M = StateT(List);
 M.inner === List;
 
-const M = ErrorT(StateT (List));
+const M = ErrorT(StateT(List));
 M.inner === StateT (List);
 M.inner.inner === List;
 ```
