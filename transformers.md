@@ -41,7 +41,7 @@ M.of(2).lift(...); // note that this effectively discards the instance
 When dealing with a larger stack of monad transformers, lifting though multiple levels with `lift` can be tedious. `liftInner` lifts from inner monad transformers without referencing them directly.
 
 ```js
-const M = ErrorT(StateT (StateT (State)));
+const M = ErrorT(StateT(StateT(State)));
 
 // To read/write the first state.
 M.lift(M.inner.get); 
@@ -53,5 +53,23 @@ M.liftInner(M.inner.get);
 // `liftInner` can be chained 
 M.liftInner.liftInner(M.inner.inner.get);
 ```
+
+# Automatic State Lifting
+All builtin Akh monad transformers automatically try to lift state operations from the first `State` monad in the stack. Any nested state computations must be manually lifted.
+
+```js
+const M = ErrorT(StateT(StateT(State)));
+
+// This is automatically lifted from the first state. 
+M.get(); 
+
+// Middle state computations must be manually lifted.
+M.liftInner(M.inner.get);
+
+// To read/write the innermost state.
+// `liftInner` can be chained 
+M.liftInner.liftInner(M.inner.inner.get);
+```
+
 
 [m-lift]: http://en.wikibooks.org/wiki/Haskell/Monad_transformers#lift
