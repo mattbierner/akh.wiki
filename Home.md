@@ -9,7 +9,7 @@
 * [Cont and ContT](cont) - regular continuations
 * [State and StateT](state)
 * [List and ListT](list)
-* [Either and EitherT](either) -
+* [Either and EitherT](either)
 
 
 ## 3rd Party Library Akh Transformers and Types
