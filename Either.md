@@ -11,8 +11,8 @@ Perform a continuation computation `m` and get the result as an `Either`. `Eithe
 ```js
 const Either = requre('akh').either
 
-Either.runEither(Either.left(4)) === { left: true, value: 4 }
-Either.runEither(Either.right(-1)) === { left: true, value: -1 }
+Either.runEither(Either.right(4)) === { right: true, value: 4 }
+Either.runEither(Either.left(-1)) === { left: true, value: -1 }
 ```
 
 #### `EitherT::runEitherT(m)`
