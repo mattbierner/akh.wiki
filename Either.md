@@ -5,6 +5,20 @@ The EitherT transformer is a monad, functor, and applicative functor.
 
 ## Running
 
+#### `Either::runEither(m)`
+Perform a continuation computation `m` and get the result as an `Either`. `Either` has a `value` property plus either a `left` or `right` property to show its type
+
+```js
+const Either = requre('akh').either
+
+Either.runEither(Either.left(4)) === { left: true, value: 4 }
+Either.runEither(Either.right(-1)) === { left: true, value: -1 }
+```
+
+#### `EitherT::runEitherT(m)`
+Same as `Either.runEither` but for a monad transformer. Returns an `Either` value inside of the inner monad.
+
+
 #### `Either::either(m, leftCallback, rightCallback)`
 Perform a continuation computation `m` and invoke `leftCallback` for `left` results and `rightCallback` for `right` results.
 
